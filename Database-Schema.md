@@ -1,4 +1,4 @@
 ## `DB Diagram`
-![alt](https://imgur.com/a/I4JDCu5.png)
+![alt](https://imgur.com/a/foF2ROj.png)
 
 
