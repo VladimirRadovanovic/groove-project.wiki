@@ -25,5 +25,17 @@
 * **Authorized user access**: As an authorized user I want to have the same access I had prior to login in, with the added functionality of being able to make a listing for a record that I would like to sell, send a purchase order for the items in my shipping cart, write a review and have access to my profile page.
 
 ## Record listings
+* **As an unauthorized user**:
+   * I would like to be able to browse(READ) through the listings and have the ability to make a decision on a purchase prior to logging in or registering.
 * **As an authorized user**:
+   * I would like to be able to browse(READ) through the listings that other users made without seeing my own listings on the same page. 
+   * I would like to be able to make(CREATE) a listing with all the relevant data for the record/s that I would like to advertise to other users.
+   * I would like to be able to navigate to my profile page via a dropdown menu in the navigation where I would be able to see(READ) the listings that I made.
+   * When on the profile page:
+     * I would like to be able to DELETE a listing that I made.
+     * I would like to be able to UPDATE a listing that I made.
+  
+   
+
+
 
