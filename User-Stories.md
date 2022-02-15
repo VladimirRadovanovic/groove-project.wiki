@@ -29,12 +29,26 @@
    * I would like to be able to browse(READ) through the listings and have the ability to make a decision on a purchase prior to logging in or registering.
 * **As an authorized user**:
    * I would like to be able to browse(READ) through the listings that other users made without seeing my own listings on the same page. 
-   * I would like to be able to make(CREATE) a listing with all the relevant data for the record/s that I would like to advertise to other users.
+   * I would like to be able to make(CREATE) a listing, via form input, with all the relevant data for the record/s that I would like to advertise to other users.
+     * I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
    * I would like to be able to navigate to my profile page via a dropdown menu in the navigation where I would be able to see(READ) the listings that I made.
    * When on the profile page:
-     * I would like to be able to DELETE a listing that I made.
-     * I would like to be able to UPDATE a listing that I made.
-  
+     * I would like to be able to DELETE a listing that I made so that I can clear my profile page from soled-out items, or items no longer for sale.
+     * I would like to be able to fill out a form and UPDATE a listing that I made so I can change the price or any other relevant data connected to the record/s that I am selling. 
+       * I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
+
+
+## Orders
+* **As an authorized/unauthorized user**:
+   * I would like to be able to see(READ) the items in my shopping cart so I can see the total cost and make a decision on the purchase.
+   * I would like to be able to add(CREATE) the items to my shopping cart so I can later purchase them.
+   * I would like to be able to change(UPDATE) the number of instances of the same item in my shopping cart so I can purchase multiple same items.
+     * I will not be loved to place an order for more items than are available.
+   * I would like to be able to remove(DELETE) items from my shopping cart and by that have the flexibility to clear my cart without purchase.
+   * I would like to be prompted to log in if I try to place an order when not logged in/registered.
+* **As an authorized user**: 
+   * I would like to have the ability to place an order.
+     * Upon placing an order I would like to be redirected to my order page so I can view all the others that I have made.
    
 
 
