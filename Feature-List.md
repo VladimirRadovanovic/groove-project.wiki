@@ -7,6 +7,7 @@
   * Authorized users can create listings. 
   * Authorized users can edit their listings.
   * Authorized users can delete their listings.
+  * Authorized users can view the listings they made.
 
 ## Orders
   * Unauthorized and authorized users can add items to the shopping cart.
