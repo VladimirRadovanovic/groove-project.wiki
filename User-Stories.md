@@ -49,11 +49,11 @@
 * **As an authorized/unauthorized user**:
    * I would like to be able to see(READ) the reviews on listings so I can make a better-informed decision on my purchase.
 * **As an authorized user**:
-   * I would like to be able to write(CREATE) a review so I can express my opinion and help other users with their decision.
+   * I would like to be able to write(CREATE) reviews so I can express my opinion and help other users with their decision.
      * I would like the website to inform me if my review is too long.
-   * I would like to be able to change(UPDATE) the review I wrote.
+   * I would like to be able to change(UPDATE) reviews I wrote should I need to clarify or edit.
      * I would like the website to inform me if my review is too long.
-   * I would like to be able to remove(DELETE) the review I wrote.
+   * I would like to be able to remove(DELETE) reviews I wrote that are no longer relevant.
 
 
 
