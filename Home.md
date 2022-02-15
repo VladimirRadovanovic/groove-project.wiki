@@ -1,6 +1,8 @@
 Welcome to the groove-project wiki!
 
-### Content
+### Content:
   * [1. Database Schema](https://github.com/VladimirRadovanovic/groove-project/wiki/Database-Schema)
   * [2. User Stories](https://github.com/VladimirRadovanovic/groove-project/wiki/User-Stories)
+  * [3. Feature List](https://github.com/VladimirRadovanovic/groove-project/wiki/Feature-List)
+
 
