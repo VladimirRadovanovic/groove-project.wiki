@@ -35,7 +35,7 @@
    * When on the profile page:
      * I would like to be able to DELETE a listing that I made so that I can clear my profile page from soled-out items, or items no longer for sale.
      * I would like to be able to fill out a form and UPDATE a listing that I made so I can change the price or any other relevant data connected to the record/s that I am selling. 
-       * I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
+       ** I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
 
 
 ## Orders
