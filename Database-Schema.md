@@ -1,5 +1,6 @@
 ## `DB Diagram`
 ![alt](https://imgur.com/y7FrbUH.png)
+![alt](https://imgur.com/y7FrbUH.png)
 
 ## `Users`
 | Column Type  | Data Type | Details |
