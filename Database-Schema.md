@@ -1,5 +1,5 @@
 ## `DB Diagram`
-![alt](https://imgur.com/SR96UiZ.png)
+![alt](https://imgur.com/jZUcBgq.png)
 
 
 ## `Users`
@@ -10,11 +10,11 @@
 | email  | varchar(255) | not null, unique |
 | hashed_password  | varchar(255) | not null, binary |
 | profile_img_url| varchar(255) | |
-| address | varchar(100) | |
-| city | varchar(100) | |
+| address | varchar(100) | not null |
+| city | varchar(100) | not null |
 | state | varchar(100) | |
-| zip_code | varchar(100) | |
-| country | varchar(100) | |
+| zip_code | varchar(100) | not null |
+| country | varchar(100) | not null |
 | created_at | timestamp | |
 
 ## `Record_listings`
