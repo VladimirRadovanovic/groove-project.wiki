@@ -1,6 +1,6 @@
 ## `DB Diagram`
-![alt](https://imgur.com/y7FrbUH.png)
-![alt](https://imgur.com/y7FrbUH.png)
+![alt](https://imgur.com/SR96UiZ.png)
+
 
 ## `Users`
 | Column Type  | Data Type | Details |
@@ -10,42 +10,30 @@
 | email  | varchar(255) | not null, unique |
 | hashed_password  | varchar(255) | not null, binary |
 | profile_img_url| varchar(255) | |
+| address | varchar(100) | |
+| city | varchar(100) | |
+| state | varchar(100) | |
+| zip_code | varchar(100) | |
+| country | varchar(100) | |
+| created_at | timestamp | |
 
 ## `Record_listings`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | PK, not null |
 | seller_id  | integer  | not null, foreign key |
-| review_id  | integer  | not null, foreign key |
 | artist | varchar(100) | not null |
 | album | varchar(100) | not null |
-| artist | varchar(100) | not null |
 | genres | varchar(100) | not null |
 | description | text(255) | not null |
 | condition | varchar(50) | not null |
 | price | decimal | not null |
-| num_copies_available | not null |
+| num_copies_available | integer | not null |
 | created_at | timestamp | |
+| img_url | varchar(255) | |
 * `seller_id` references `users` table
-* `review_id` references `reviews` table
 
-## `Images`
-| Column Type  | Data Type | Details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | PK, not null |
-| url | varchar(255) | not null |
-| record_listing_id  | integer  | not null, foreign key |
-| created_at | timestamp | |
-* `record_listing_id` references `record_listings` table
 
-## `Tracks`
-| Column Type  | Data Type | Details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | PK, not null |
-| duration | decimal |  |
-| record_listing_id  | integer  | not null, foreign key |
-| created_at | timestamp | |
-* `record_listing_id` references `record_listings` table
 
 ## `Orders`
 | Column Type  | Data Type | Details |
@@ -53,27 +41,21 @@
 | id  | integer  | PK, not null |
 | user_id  | integer  | not null, foreign key |
 | created_at | timestamp | |
+| total_cost | float | not null |
+| delivery_instructions | varchar(100) | |
 * `user_id` references `users` table
 
-## `Order_items(join table)`
+## `Order_items`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | order_id  | integer  | not null, foreign key |
 | record_listing_id  | integer  | not null, foreign key |
+| num_items_ordered | integer | not null |
+| created_at | timestamp | |
 * `order_id` references `orders` table
 * `record_listing_id` references `record_listings` table
 
-## `Reviews`
-| Column Type  | Data Type | Details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | PK, not null |
-| review  | text(255)  | not null |
-| user_id  | integer  | not null, foreign key |
-| record_listing_id  | integer  | not null, foreign key |
-| star_rating | decimal | |
-|created_at | timestamp | |
-* `user_id` references `users` table
-* `record_listing_id` references `record_listings` table
+
 
 
 
