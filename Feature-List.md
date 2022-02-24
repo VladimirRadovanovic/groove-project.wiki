@@ -1,6 +1,7 @@
 ## User Accounts
   * Demo login and user authentication.
   * Users can browse the site without being authenticated, but some actions will be restricted.
+  * Authorized users can update their profile information when on their profile page.
 
 ## Record listings
   * Unauthorized and authorized users can browse through the listings.
