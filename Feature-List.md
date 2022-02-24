@@ -17,9 +17,9 @@
   * Authorized users can place an order for the item/s in the shopping cart without being able to purchase more instances of one item than available.
   * Authorized users can view the items previously ordered.
 
-## To do
+## To do:
 
-## Reviews
+### Reviews
   * Unauthorized and authorized users can read the reviews made on any of the listings.
   * Authorized users can write a review on any of the listings not made by them.
   * Authorized users can read the reviews left on their listing/s.
