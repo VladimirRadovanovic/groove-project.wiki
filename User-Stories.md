@@ -20,6 +20,12 @@
 * **Unauthorized user access**: As an unauthorized user I want to be able to browse the website so I can determine if I am interested in any of the vinyl records advertised. My access without logging in or registering will be limited to READing the data available and adding records to the shopping cart without the ability to advertise a listing, place an order, or navigate to other users' profiles.
 
 * **Authorized user access**: As an authorized user I want to have the same access I had prior to login in, with the added functionality of being able to make a listing for vinyl record/s that I would like to sell, send a purchase order for the item/s in my shopping cart, have access to my profile page, and have access to other users profile pages where I would be able to see all the listings made by that specific user.
+
+## Profile
+* **Unauthorized user access**: As an unauthorized user I will not have access to my profile page.
+
+* **Authorized user access**: As an authorized user I want to be able to navigate to my profile page where I can update my user info, including my profile picture.
+
 ## Record listings
 * **As an unauthorized user**:
    *  I would like to browse(READ) through the listings by clicking on one of the three easy to see calls to action that would take me to the page where I would be able to see all the listings advertised. This allows me to have the ability to decide on a purchase before logging in or registering.
@@ -39,7 +45,9 @@
 ## Orders
 * **As an authorized/unauthorized user**:
    * I would like to be able to see the items in my shopping cart so I can see the total cost and make a decision on the purchase.
-   * I would like to be able to add the items to my shopping cart so I can later purchase them.
+   * I would like to be able to add the items to my shopping cart by clicking on the 'Add to Cart' button located on the back of the card displaying the info for the listing. The card should flip over showing the said button when hovered over.
+      * When clicking on the 'Add to Cart' button I would like to be redirected to my shopping cart so I can easily check out my order.
+      * When I click to add the same record to the cart twice I would like to not duplicate that item in my cart so I don't accidentally buy two of the same things.
    * I would like to be able to change the number of instances of the same item in my shopping cart so I can purchase multiple same items.
      * I will not be allowed to place an order for more items than are available.
    * I would like to be able to remove items from my shopping cart and by that have the flexibility to clear my cart without purchase.
