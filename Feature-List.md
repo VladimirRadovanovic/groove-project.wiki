@@ -24,7 +24,9 @@
 
 ### AWS S3 
   * Authorized users can upload a profile picture.
+  * Authorized users update their profile picture.
   * Authorized users can upload a picture for the listing they are making.
+  * Authorized users can update the picture associated with the listing they created.
 
 ## To do:
 
