@@ -23,35 +23,36 @@
 ## Record listings
 * **As an unauthorized user**:
    *  I would like to browse(READ) through the listings by clicking on one of the three easy to see calls to action that would take me to the page where I would be able to see all the listings advertised. This allows me to have the ability to decide on a purchase before logging in or registering.
-   * I would like to be able to click on the 'View Details', located on the back of the card, that flips when hovered over, and exposes the 'View Details', 'Add to Cart', and the record description.
+   * I would like to be able to click on the 'View Details', located on the back of the card, that flips when hovered over, and exposes the 'View Details', 'Add to Cart', and the record description. When clicking 'View Details' I would like to be taken to the page showing all the data associated with that listing.
 * **As an authorized user**:
    * I would like to be able to browse(READ) through the listings that other users made without seeing my own listings on the same page. 
-   * I would like to be able to click on the 'View Details', located on the back of the card, that flips when hovered over, and exposes the 'View Details', 'Add to Cart', and the record description.
-   * I would like the ability to go to other users profiles, by clicking on their username located in the header of the page I am taken to when viewing details for a specific record. When on that page I would like to see all the listings that a specific user is selling so I can easily purchase things from my preferred sellers. 
+   * I would like to be able to click on the 'View Details', located on the back of the card, that flips when hovered over, and exposes the 'View Details', 'Add to Cart', and the record description. When clicking 'View Details' I would like to be taken to the page showing all the data associated with that listing.
+   * I would like the ability to go to other users profiles, by clicking on their username located in the header of the page I am taken to when viewing details for a specific listing. When on that page I would like to see all the listings that a specific user is selling so I can easily purchase things from my preferred sellers. 
    * I would like to be able to make(CREATE) a listing, via form input, with all the relevant data for the record/s that I would like to advertise to other users.
-   * I would like the ability to upload a photo for the listing that I am making by clicking on a button below my form and confirming my input so I can better present my listing to others.
+   * I would like the ability to optionally upload a photo for the listing that I am making by clicking on a button below my form and confirming my input so I can better present my listing to others.
      * I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
    * I would like to be able to navigate to my profile page via a dropdown menu in the navigation where I would be able to see(READ) the listings that I made.
    * When on the profile page:
      * I would like to be able to DELETE a listing that I made so that I can clear my profile page from soled-out items, or items no longer for sale.
      * I would like to be able to fill out a form and UPDATE a listing that I made so I can change the price or any other relevant data connected to the record/s that I am selling. 
-     * I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
+       - I would like the website to inform me of the validations I failed to pass on unsuccessful form submission.
 ## Orders
 * **As an authorized/unauthorized user**:
    * I would like to be able to see the items in my shopping cart so I can see the total cost and make a decision on the purchase.
    * I would like to be able to add the items to my shopping cart so I can later purchase them.
    * I would like to be able to change the number of instances of the same item in my shopping cart so I can purchase multiple same items.
-     * I will not be loved to place an order for more items than are available.
+     * I will not be allowed to place an order for more items than are available.
    * I would like to be able to remove items from my shopping cart and by that have the flexibility to clear my cart without purchase.
-   * I would like to be able to set delivery instructions by clicking on the 'Set Delivery Instruction' located under the items in my shipping cart. I would like this to be optional and default to 'Deliver to the front door' if not filed out. 
+   * I would like to be able to set delivery instructions by clicking on the 'Set Delivery Instruction' located under the items in my shopping cart. I would like this to be optional and default to 'Deliver to the front door' if not filed out. 
    * I would like to be prompted to log in if I try to place an order when not logged in/registered.
 * **As an authorized user**: 
    * I would like to have the ability to place(CREATE) an order.
    * I would like to be informed if I am trying to place an order for more records than available.
-   * If I accidentally, prior to logging in, add a record/s to my shopping cart that I am advertising I would like to be informed of it when trying to send a purchase order, so I don't but my own records.
+   * If I accidentally, prior to logging in, add a record/s to my shopping cart that I am advertising I would like to be informed of it when trying to send a purchase order, so I don't buy my own records.
      * Upon placing a successful order I would like to be redirected to my profile/order page so I can view(READ) all the others that I have made.
    * When on my profile/order page I would like to be able to cancel(DELETE) the orders that I have made, if they haven't been made more than two days ago.
    * When on my profile/order page I would like to be able to edit(UPDATE) the delivery instructions for the orders that I have made, if they haven't been made more than two days ago.
+   * If the order has been made more than two days ago, knowing that the website guarantees a two-day delivery, I would like the expected delivery date to change to 'Delivered', and for the options to cancel or update the order to no longer be available.
 
 
 
