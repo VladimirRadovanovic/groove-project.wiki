@@ -7,7 +7,7 @@
   * Authorized users can create listings. 
   * Authorized users can edit their listings.
   * Authorized users can delete their listings.
-  * Authorized users can view the listings they made.
+  * Authorized users can view the listings they made by navigating to the profile page.
 
 ## Orders
   * Unauthorized and authorized users can add items to the shopping cart.
@@ -15,7 +15,10 @@
   * Unauthorized and authorized users can remove items from the shopping cart.
   * Unauthorized and authorized users can update the number of instances of an item in the shopping cart. 
   * Authorized users can place an order for the item/s in the shopping cart without being able to purchase more instances of one item than available.
-  * Authorized users can view the items previously ordered.
+  * Authorized users can view the items previously ordered by navigating to their profile page.
+  * Authorized users, when on their profile page, can edit the delivery instructions for the order they have made if the order was made not more than two days prior.
+  * Authorized users, when on their profile page, can cancel the order they have made if the order was made not more than two days prior.
+  * Unauthorized users will be prompted to log in when trying to place an order.
 
 ## To do:
 
