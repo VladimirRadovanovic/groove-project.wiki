@@ -20,6 +20,12 @@
   * Authorized users, when on their profile page, can cancel the order they have made if the order was made not more than two days prior.
   * Unauthorized users will be prompted to log in when trying to place an order.
 
+## Bonus feature:
+
+### AWS S3 
+  * Authorized users can upload a profile picture.
+  * Authorized users can upload a picture for the listing they are making.
+
 ## To do:
 
 ### Reviews
@@ -28,3 +34,6 @@
   * Authorized users can read the reviews left on their listing/s.
   * Authorized users can edit the reviews they made.
   * Authorized users can delete the reviews they made.
+
+### Search
+  * Unauthorized and authorized can search for records by artist, album name, or seller username.
