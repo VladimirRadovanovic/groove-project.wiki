@@ -21,15 +21,11 @@
   * Authorized users, when on their profile page, can cancel the order they have made if the order was made not more than two days prior.
   * Unauthorized users will be prompted to log in when trying to place an order.
 
-## Bonus feature:
-
 ### AWS S3 
   * Authorized users can upload a profile picture.
   * Authorized users update their profile picture.
   * Authorized users can upload a picture for the listing they are making.
   * Authorized users can update the picture associated with the listing they created.
-
-## To do:
 
 ### Reviews
   * Unauthorized and authorized users can read the reviews made on any of the listings.
